@@ -202,6 +202,3 @@ pip install -r requirements.txt
 ## Author
 
 **Kannchi Maithil**
-
-Integrated M.Tech, Computational & Data Science  
-VIT Bhopal University
